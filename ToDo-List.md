@@ -1,5 +1,5 @@
 - [ √ ] Adds java bare skeleton
 - [ √ ] Adds DB bare skeleton
-- [ √ ] Update Readme text
+- [ ] Update Readme text
 - [ ] Clean up application app.js file 
 - [ ] Maven tasks for front end
